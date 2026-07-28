@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vFi1bPYg864=",
+  "dgSpecHash": "3BLjTHFD1eQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
+  "projectFilePath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Zzz\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
     "C:\\Users\\Zzz\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",

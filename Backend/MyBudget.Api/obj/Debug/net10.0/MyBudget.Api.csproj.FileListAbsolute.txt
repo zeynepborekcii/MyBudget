@@ -154,3 +154,4 @@ C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\obj\Debug\net
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\obj\Debug\net10.0\MyBudget.Api.genruntimeconfig.cache
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\obj\Debug\net10.0\ref\MyBudget.Api.dll
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\bin\Debug\net10.0\swagger.json
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\obj\Debug\net10.0\MyBudget.Api.sourcelink.json

@@ -14,4 +14,10 @@ public class GetTransactionsQuery : IRequest<List<TransactionDto>>
     public DateTime? EndDate { get; set; }
     public Guid? CategoryId { get; set; }
     public TransactionType? Type { get; set; }
+    public string? Search { get; set; }
+    public decimal? MinAmount { get; set; }
+    public decimal? MaxAmount { get; set; }
+    public DatePreset? DatePreset { get; set; }
+    public TransactionSortBy? SortBy { get; set; }
+    public SortDirection? SortDirection { get; set; }
 }

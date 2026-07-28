@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "bODPjLd/UXQ=",
+  "dgSpecHash": "DCT5+XdGF44=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
+  "projectFilePath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Zzz\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
     "C:\\Users\\Zzz\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",

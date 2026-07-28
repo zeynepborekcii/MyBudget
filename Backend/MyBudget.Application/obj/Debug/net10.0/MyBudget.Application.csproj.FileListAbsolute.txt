@@ -13,3 +13,4 @@ C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\obj\D
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\obj\Debug\net10.0\refint\MyBudget.Application.dll
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\obj\Debug\net10.0\MyBudget.Application.pdb
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\obj\Debug\net10.0\ref\MyBudget.Application.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\obj\Debug\net10.0\MyBudget.Application.sourcelink.json

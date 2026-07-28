@@ -9,3 +9,4 @@ C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\refint\MyBudget.Domain.dll
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.pdb
 C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\ref\MyBudget.Domain.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.sourcelink.json

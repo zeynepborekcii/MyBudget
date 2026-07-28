@@ -6,6 +6,7 @@ using MyBudget.Application.Interfaces.Context;
 using MyBudget.Application.Interfaces.Services;
 using MyBudget.Infrastructure.Authentication;
 using MyBudget.Infrastructure.Persistence.Context;
+using MyBudget.Infrastructure.Services;
 
 namespace MyBudget.Infrastructure;
 
@@ -32,6 +33,9 @@ public static class DependencyInjection
             options.UseNpgsql(configuration.GetConnectionString("DefaultConnection")));
 
         services.AddScoped<IApplicationDbContext>(provider => provider.GetRequiredService<ApplicationDbContext>());
+
+        // File Storage
+        services.AddScoped<IFileStorageService, LocalFileStorageService>();
 
         // İleride Repositories vb. eklenecek (Scoped olarak).
         

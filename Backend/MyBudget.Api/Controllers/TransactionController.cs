@@ -28,19 +28,35 @@ public class TransactionController : ControllerBase
     }
 
     /// <summary>
-    /// Retrieves a list of transactions for the authenticated user, optionally filtered.
+    /// Retrieves a list of transactions for the authenticated user, optionally filtered and sorted.
     /// </summary>
+    /// <param name="search">Optional text search on Note, CategoryName or Amount.</param>
     /// <param name="startDate">Optional start date filter.</param>
     /// <param name="endDate">Optional end date filter.</param>
+    /// <param name="datePreset">Optional date preset (overrides startDate and endDate).</param>
     /// <param name="categoryId">Optional filter by category ID.</param>
-    /// <param name="type">Optional filter by transaction type (Income/Expense).</param>
+    /// <param name="type">Optional filter by transaction type (Income/Expense/All).</param>
+    /// <param name="minAmount">Optional minimum amount filter.</param>
+    /// <param name="maxAmount">Optional maximum amount filter.</param>
+    /// <param name="sortBy">Optional field to sort by.</param>
+    /// <param name="sortDirection">Optional sort direction (Ascending/Descending).</param>
     /// <returns>A list of transactions.</returns>
     /// <response code="200">Returns the filtered transactions.</response>
     /// <response code="401">If the user is not authenticated.</response>
     [HttpGet]
     [ProducesResponseType(typeof(IEnumerable<MyBudget.Application.Features.Transactions.DTOs.TransactionDto>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]
-    public async Task<IActionResult> GetAll([FromQuery] DateTime? startDate, [FromQuery] DateTime? endDate, [FromQuery] Guid? categoryId, [FromQuery] TransactionType? type)
+    public async Task<IActionResult> GetAll(
+        [FromQuery] string? search,
+        [FromQuery] DateTime? startDate, 
+        [FromQuery] DateTime? endDate, 
+        [FromQuery] DatePreset? datePreset,
+        [FromQuery] Guid? categoryId, 
+        [FromQuery] TransactionType? type,
+        [FromQuery] decimal? minAmount,
+        [FromQuery] decimal? maxAmount,
+        [FromQuery] TransactionSortBy? sortBy,
+        [FromQuery] SortDirection? sortDirection)
     {
         var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
         if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
@@ -51,10 +67,16 @@ public class TransactionController : ControllerBase
         var query = new GetTransactionsQuery
         {
             UserId = userId,
+            Search = search,
             StartDate = startDate,
             EndDate = endDate,
+            DatePreset = datePreset,
             CategoryId = categoryId,
-            Type = type
+            Type = type,
+            MinAmount = minAmount,
+            MaxAmount = maxAmount,
+            SortBy = sortBy,
+            SortDirection = sortDirection
         };
 
         var result = await _mediator.Send(query);

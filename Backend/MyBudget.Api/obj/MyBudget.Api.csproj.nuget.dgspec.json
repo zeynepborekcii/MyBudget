@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj": {}
+    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj": {
+    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
+        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
         "projectName": "MyBudget.Api",
-        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
+        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\MyBudget.Api.csproj",
         "packagesPath": "C:\\Users\\Zzz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Api\\obj\\",
+        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,11 +33,11 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
-                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj"
+              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
+                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj"
               },
-              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj"
+              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj"
               }
             }
           }
@@ -532,14 +532,14 @@
         }
       }
     },
-    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
+    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
+        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
         "projectName": "MyBudget.Application",
-        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
+        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj",
         "packagesPath": "C:\\Users\\Zzz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\obj\\",
+        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -561,8 +561,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj": {
-                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj"
+              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj": {
+                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj"
               }
             }
           }
@@ -898,14 +898,14 @@
         }
       }
     },
-    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj": {
+    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj",
         "projectName": "MyBudget.Domain",
-        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj",
+        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\MyBudget.Domain.csproj",
         "packagesPath": "C:\\Users\\Zzz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Domain\\obj\\",
+        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1238,14 +1238,14 @@
         }
       }
     },
-    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj": {
+    "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj",
         "projectName": "MyBudget.Infrastructure",
-        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\MyBudget.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Zzz\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1267,8 +1267,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
-                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\MyBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj"
+              "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj": {
+                "projectPath": "C:\\Users\\Zzz\\Desktop\\mobilProjelerim\\myBudget\\Backend\\MyBudget.Application\\MyBudget.Application.csproj"
               }
             }
           }
