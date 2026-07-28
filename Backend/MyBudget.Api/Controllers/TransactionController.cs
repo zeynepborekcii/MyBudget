@@ -1,0 +1,179 @@
+using MediatR;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using MyBudget.Application.Features.Transactions.Commands.CreateTransaction;
+using MyBudget.Application.Features.Transactions.Commands.DeleteTransaction;
+using MyBudget.Application.Features.Transactions.Commands.UpdateTransaction;
+using MyBudget.Application.Features.Transactions.Queries.GetTransactionById;
+using MyBudget.Application.Features.Transactions.Queries.GetTransactions;
+using MyBudget.Domain.Enums;
+using System.Security.Claims;
+
+namespace MyBudget.Api.Controllers;
+
+/// <summary>
+/// Provides endpoints for managing the authenticated user's transactions.
+/// </summary>
+[Authorize]
+[ApiController]
+[Route("api/[controller]")]
+[Produces("application/json")]
+public class TransactionController : ControllerBase
+{
+    private readonly IMediator _mediator;
+
+    public TransactionController(IMediator mediator)
+    {
+        _mediator = mediator;
+    }
+
+    /// <summary>
+    /// Retrieves a list of transactions for the authenticated user, optionally filtered.
+    /// </summary>
+    /// <param name="startDate">Optional start date filter.</param>
+    /// <param name="endDate">Optional end date filter.</param>
+    /// <param name="categoryId">Optional filter by category ID.</param>
+    /// <param name="type">Optional filter by transaction type (Income/Expense).</param>
+    /// <returns>A list of transactions.</returns>
+    /// <response code="200">Returns the filtered transactions.</response>
+    /// <response code="401">If the user is not authenticated.</response>
+    [HttpGet]
+    [ProducesResponseType(typeof(IEnumerable<MyBudget.Application.Features.Transactions.DTOs.TransactionDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    public async Task<IActionResult> GetAll([FromQuery] DateTime? startDate, [FromQuery] DateTime? endDate, [FromQuery] Guid? categoryId, [FromQuery] TransactionType? type)
+    {
+        var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        var query = new GetTransactionsQuery
+        {
+            UserId = userId,
+            StartDate = startDate,
+            EndDate = endDate,
+            CategoryId = categoryId,
+            Type = type
+        };
+
+        var result = await _mediator.Send(query);
+        return Ok(result);
+    }
+
+    /// <summary>
+    /// Retrieves a specific transaction by its ID.
+    /// </summary>
+    /// <param name="id">The ID of the transaction.</param>
+    /// <returns>The transaction details.</returns>
+    /// <response code="200">Returns the requested transaction.</response>
+    /// <response code="401">If the user is not authenticated.</response>
+    /// <response code="404">If the transaction does not exist or does not belong to the user.</response>
+    [HttpGet("{id}")]
+    [ProducesResponseType(typeof(MyBudget.Application.Features.Transactions.DTOs.TransactionDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> GetById(Guid id)
+    {
+        var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        var query = new GetTransactionByIdQuery
+        {
+            UserId = userId,
+            Id = id
+        };
+
+        var result = await _mediator.Send(query);
+        return Ok(result);
+    }
+
+    /// <summary>
+    /// Creates a new transaction.
+    /// </summary>
+    /// <param name="command">The transaction creation command.</param>
+    /// <returns>The ID of the newly created transaction.</returns>
+    /// <response code="200">Transaction created successfully.</response>
+    /// <response code="400">If the request is invalid.</response>
+    /// <response code="401">If the user is not authenticated.</response>
+    [HttpPost]
+    [ProducesResponseType(typeof(Guid), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    public async Task<IActionResult> Create([FromBody] CreateTransactionCommand command)
+    {
+        var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        command.UserId = userId;
+        var transactionId = await _mediator.Send(command);
+        
+        return Ok(transactionId);
+    }
+
+    /// <summary>
+    /// Updates an existing transaction.
+    /// </summary>
+    /// <param name="id">The ID of the transaction to update.</param>
+    /// <param name="command">The update command containing the new details.</param>
+    /// <returns>No content on success.</returns>
+    /// <response code="204">Transaction updated successfully.</response>
+    /// <response code="400">If the request is invalid.</response>
+    /// <response code="401">If the user is not authenticated.</response>
+    /// <response code="404">If the transaction does not exist or does not belong to the user.</response>
+    [HttpPut("{id}")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> Update(Guid id, [FromBody] UpdateTransactionCommand command)
+    {
+        var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        command.UserId = userId;
+        command.Id = id;
+        
+        await _mediator.Send(command);
+        return NoContent();
+    }
+
+    /// <summary>
+    /// Deletes a transaction.
+    /// </summary>
+    /// <param name="id">The ID of the transaction to delete.</param>
+    /// <returns>No content on success.</returns>
+    /// <response code="204">Transaction deleted successfully.</response>
+    /// <response code="401">If the user is not authenticated.</response>
+    /// <response code="404">If the transaction does not exist or does not belong to the user.</response>
+    [HttpDelete("{id}")]
+    [ProducesResponseType(StatusCodes.Status204NoContent)]
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    [ProducesResponseType(StatusCodes.Status404NotFound)]
+    public async Task<IActionResult> Delete(Guid id)
+    {
+        var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        var command = new DeleteTransactionCommand
+        {
+            UserId = userId,
+            Id = id
+        };
+
+        await _mediator.Send(command);
+        return NoContent();
+    }
+}

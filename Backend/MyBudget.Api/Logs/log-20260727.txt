@@ -1,0 +1,1058 @@
+2026-07-27 08:44:23.092 +03:00 [INF] User profile is available. Using 'C:\Users\Zzz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-27 08:44:23.629 +03:00 [INF] Now listening on: http://localhost:5010
+2026-07-27 08:44:23.647 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-27 08:44:23.654 +03:00 [INF] Hosting environment: Development
+2026-07-27 08:44:23.659 +03:00 [INF] Content root path: C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api
+2026-07-27 08:44:49.698 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+2026-07-27 08:44:50.019 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 304 null null 327.0564ms
+2026-07-27 08:44:50.069 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.css - null null
+2026-07-27 08:44:50.069 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-27 08:44:50.069 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+2026-07-27 08:44:50.070 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.js - null null
+2026-07-27 08:44:50.083 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - null null
+2026-07-27 08:44:50.125 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.css - 304 null null 56.7513ms
+2026-07-27 08:44:50.125 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 304 null null 56.351ms
+2026-07-27 08:44:50.138 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.js - 304 null null 68.2736ms
+2026-07-27 08:44:50.140 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 304 null null 71.1388ms
+2026-07-27 08:44:50.178 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - 304 null null 95.2329ms
+2026-07-27 08:44:51.933 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-07-27 08:44:52.460 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 527.8473ms
+2026-07-27 08:52:53.805 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/register - application/json 110
+2026-07-27 08:52:53.849 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-07-27 08:52:53.932 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Register (MyBudget.Api)'
+2026-07-27 08:52:53.988 +03:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MyBudget.Application.Features.Authentication.Commands.Register.RegisterCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 08:52:54.036 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-27 08:52:56.924 +03:00 [WRN] Entity 'Category' has a global query filter defined and is the required end of a relationship with the entity 'ScheduledTransaction'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-27 08:52:58.857 +03:00 [INF] Executed DbCommand (152ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Users" AS u
+    WHERE u."Email" = @email)
+2026-07-27 08:53:00.828 +03:00 [INF] Executed DbCommand (36ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Guid), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?', @p6='?', @p7='?' (DbType = Boolean), @p8='?' (DbType = Boolean), @p9='?' (DbType = DateTime), @p10='?', @p11='?', @p12='?', @p13='?' (DbType = DateTime), @p14='?' (DbType = Guid), @p15='?' (DbType = Guid), @p16='?' (DbType = DateTime), @p17='?' (DbType = Guid), @p18='?' (DbType = DateTime), @p19='?' (DbType = Guid), @p20='?', @p21='?' (DbType = DateTime), @p22='?', @p23='?' (DbType = Boolean), @p24='?' (DbType = Boolean), @p25='?', @p26='?' (DbType = DateTime), @p27='?' (DbType = Guid), @p28='?' (DbType = Guid), @p29='?' (DbType = Guid), @p30='?', @p31='?' (DbType = DateTime), @p32='?' (DbType = Guid), @p33='?' (DbType = DateTime), @p34='?' (DbType = Guid), @p35='?' (DbType = Boolean), @p36='?', @p37='?', @p38='?' (DbType = DateTime), @p39='?' (DbType = Guid), @p40='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Users" ("Id", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "Email", "FirstName", "IsActive", "IsDeleted", "LastLoginAt", "LastName", "PasswordHash", "SecurityStamp", "UpdatedAt", "UpdatedBy")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14);
+INSERT INTO "UserSessions" ("Id", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "DeviceName", "ExpiresAt", "IpAddress", "IsDeleted", "IsRevoked", "RefreshToken", "UpdatedAt", "UpdatedBy", "UserId")
+VALUES (@p15, @p16, @p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28);
+INSERT INTO "UserSettings" ("Id", "BaseCurrency", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "IsDeleted", "Language", "Theme", "UpdatedAt", "UpdatedBy", "UserId")
+VALUES (@p29, @p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39, @p40);
+2026-07-27 08:53:00.901 +03:00 [INF] Executing OkObjectResult, writing value of type 'MyBudget.Application.DTOs.Authentication.AuthenticationResult'.
+2026-07-27 08:53:00.938 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Register (MyBudget.Api) in 6927.0242ms
+2026-07-27 08:53:00.951 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Register (MyBudget.Api)'
+2026-07-27 08:53:00.983 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/register - 200 null application/json; charset=utf-8 7177.4495ms
+2026-07-27 08:53:54.892 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 65
+2026-07-27 08:53:54.906 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 08:53:54.936 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 08:53:55.253 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 08:53:56.160 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Guid), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?', @p6='?' (DbType = DateTime), @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = Boolean), @p10='?', @p11='?' (DbType = DateTime), @p12='?' (DbType = Guid), @p13='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "UserSessions" ("Id", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "DeviceName", "ExpiresAt", "IpAddress", "IsDeleted", "IsRevoked", "RefreshToken", "UpdatedAt", "UpdatedBy", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-07-27 08:53:56.181 +03:00 [INF] Executing OkObjectResult, writing value of type 'MyBudget.Application.DTOs.Authentication.AuthenticationResult'.
+2026-07-27 08:53:56.195 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 1245.0639ms
+2026-07-27 08:53:56.207 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 08:53:56.219 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 200 null application/json; charset=utf-8 1327.5186ms
+2026-07-27 08:55:26.018 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 08:55:26.168 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 08:55:26.197 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 08:55:26.368 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 08:55:26.393 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 08:55:26.453 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 240.0426ms
+2026-07-27 08:55:26.469 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 08:55:26.482 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 463.224ms
+2026-07-27 09:00:37.412 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Category - application/json 104
+2026-07-27 09:00:37.427 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.Create (MyBudget.Api)'
+2026-07-27 09:00:37.453 +03:00 [INF] Route matched with {action = "Create", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MyBudget.Application.Features.Categories.Commands.CreateCategory.CreateCategoryCommand) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:00:37.655 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[@request_UserId='?' (DbType = Guid), @request_Type='?', @ToLower='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted") AND c."UserId" = @request_UserId AND c."Type" = @request_Type AND lower(c."Name") = @ToLower)
+2026-07-27 09:00:37.800 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?' (DbType = DateTime), @p5='?' (DbType = Guid), @p6='?' (DbType = Int32), @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = Boolean), @p10='?' (DbType = Boolean), @p11='?', @p12='?', @p13='?' (DbType = DateTime), @p14='?' (DbType = Guid), @p15='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Categories" ("Id", "ColorHex", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "DisplayOrder", "IconCode", "IsArchived", "IsDefault", "IsDeleted", "Name", "Type", "UpdatedAt", "UpdatedBy", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-27 09:00:37.815 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Guid'.
+2026-07-27 09:00:37.830 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.Create (MyBudget.Api) in 359.7313ms
+2026-07-27 09:00:37.840 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.Create (MyBudget.Api)'
+2026-07-27 09:00:37.849 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Category - 200 null application/json; charset=utf-8 437.3944ms
+2026-07-27 09:01:26.591 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 09:01:26.601 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:01:26.609 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:01:26.651 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:01:26.669 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:01:26.686 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 60.1373ms
+2026-07-27 09:01:26.697 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:01:26.710 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 118.4963ms
+2026-07-27 09:08:46.058 +03:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0 - application/json 112
+2026-07-27 09:08:46.069 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.Update (MyBudget.Api)'
+2026-07-27 09:08:46.095 +03:00 [INF] Route matched with {action = "Update", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, MyBudget.Application.Features.Categories.Commands.UpdateCategory.UpdateCategoryCommand) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:08:46.221 +03:00 [INF] Executed DbCommand (21ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_Id AND c."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 09:08:46.266 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[@p4='?' (DbType = Guid), @p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Categories" SET "ColorHex" = @p0, "DisplayOrder" = @p1, "IconCode" = @p2, "Name" = @p3
+WHERE "Id" = @p4;
+2026-07-27 09:08:46.290 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-07-27 09:08:46.302 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.Update (MyBudget.Api) in 177.0687ms
+2026-07-27 09:08:46.311 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.Update (MyBudget.Api)'
+2026-07-27 09:08:46.322 +03:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0 - 204 null null 262.9371ms
+2026-07-27 09:11:00.559 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 09:11:00.569 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:11:00.575 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:11:00.601 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:11:00.618 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:11:00.634 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 48.4707ms
+2026-07-27 09:11:00.647 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:11:00.660 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 100.4319ms
+2026-07-27 09:18:44.359 +03:00 [INF] Request starting HTTP/1.1 PATCH http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0/archive - null null
+2026-07-27 09:18:44.369 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.Archive (MyBudget.Api)'
+2026-07-27 09:18:44.392 +03:00 [INF] Route matched with {action = "Archive", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Archive(System.Guid) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:18:44.471 +03:00 [INF] Executed DbCommand (23ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_Id AND c."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 09:18:44.495 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@p1='?' (DbType = Guid), @p0='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Categories" SET "IsArchived" = @p0
+WHERE "Id" = @p1;
+2026-07-27 09:18:44.510 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-07-27 09:18:44.524 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.Archive (MyBudget.Api) in 116.7971ms
+2026-07-27 09:18:44.531 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.Archive (MyBudget.Api)'
+2026-07-27 09:18:44.541 +03:00 [INF] Request finished HTTP/1.1 PATCH http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0/archive - 204 null null 182.2731ms
+2026-07-27 09:19:51.530 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 09:19:51.538 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:19:51.545 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:19:51.566 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:19:51.580 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:19:51.596 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 40.6493ms
+2026-07-27 09:19:51.606 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:19:51.617 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 87.2588ms
+2026-07-27 09:27:39.672 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 09:27:39.682 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:27:39.715 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:27:39.776 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:27:39.792 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:27:39.808 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 86.0833ms
+2026-07-27 09:27:39.820 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:27:39.830 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 157.695ms
+2026-07-27 09:43:08.806 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=true - null null
+2026-07-27 09:43:08.820 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:43:08.825 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:43:08.906 +03:00 [INF] Executed DbCommand (18ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId)
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:43:08.923 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:43:08.937 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 98.4583ms
+2026-07-27 09:43:08.946 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:43:08.957 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=true - 200 null application/json; charset=utf-8 151.2285ms
+2026-07-27 09:50:01.227 +03:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0 - null null
+2026-07-27 09:50:01.235 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.Delete (MyBudget.Api)'
+2026-07-27 09:50:01.261 +03:00 [INF] Route matched with {action = "Delete", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:50:01.341 +03:00 [INF] Executed DbCommand (22ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_Id AND c."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 09:50:01.378 +03:00 [INF] Executed DbCommand (10ms) [Parameters=[@request_Id='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Transactions" AS t
+    WHERE NOT (t."IsDeleted") AND t."CategoryId" = @request_Id)
+2026-07-27 09:50:01.402 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@p3='?' (DbType = Guid), @p0='?' (DbType = DateTime), @p1='?' (DbType = Guid), @p2='?' (DbType = Boolean)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Categories" SET "DeletedAt" = @p0, "DeletedBy" = @p1, "IsDeleted" = @p2
+WHERE "Id" = @p3;
+2026-07-27 09:50:01.423 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-07-27 09:50:01.438 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.Delete (MyBudget.Api) in 161.6228ms
+2026-07-27 09:50:01.450 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.Delete (MyBudget.Api)'
+2026-07-27 09:50:01.464 +03:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5010/api/Category/28c1f207-8245-4a17-8497-9350f0db77d0 - 204 null null 236.5236ms
+2026-07-27 09:53:34.445 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=true - null null
+2026-07-27 09:53:34.459 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:53:34.467 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:53:34.493 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId)
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:53:34.512 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:53:34.529 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 45.4354ms
+2026-07-27 09:53:34.542 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:53:34.555 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=true - 200 null application/json; charset=utf-8 109.1864ms
+2026-07-27 09:54:09.912 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - null null
+2026-07-27 09:54:09.926 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:54:09.966 +03:00 [INF] Route matched with {action = "GetAll", controller = "Category"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(Boolean, System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.CategoryController (MyBudget.Api).
+2026-07-27 09:54:09.993 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."UserId", c."Name", c."Type", c."IconCode", c."ColorHex", c."DisplayOrder", c."IsDefault", c."IsArchived"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND (c."UserId" IS NULL OR c."UserId" = @request_UserId) AND NOT (c."IsArchived")
+ORDER BY c."DisplayOrder", c."Name"
+2026-07-27 09:54:10.012 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Categories.DTOs.CategoryDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 09:54:10.030 +03:00 [INF] Executed action MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api) in 41.7712ms
+2026-07-27 09:54:10.044 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.CategoryController.GetAll (MyBudget.Api)'
+2026-07-27 09:54:10.056 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Category?includeArchived=false - 200 null application/json; charset=utf-8 143.7786ms
+2026-07-27 10:13:46.923 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Transaction - application/json 192
+2026-07-27 10:13:46.975 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '27.07.2026 06:53:56', Current time (UTC): '27.07.2026 07:13:46'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-07-27 10:13:47.007 +03:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '27.07.2026 06:53:56', Current time (UTC): '27.07.2026 07:13:46'.
+2026-07-27 10:13:47.020 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-07-27 10:13:47.043 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-07-27 10:13:47.053 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Transaction - 401 0 null 130.3985ms
+2026-07-27 10:58:31.246 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 60
+2026-07-27 10:58:31.266 +03:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '27.07.2026 06:53:56', Current time (UTC): '27.07.2026 07:58:31'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-07-27 10:58:31.288 +03:00 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '27.07.2026 06:53:56', Current time (UTC): '27.07.2026 07:58:31'.
+2026-07-27 10:58:31.302 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:58:31.315 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 10:58:31.422 +03:00 [INF] Executed DbCommand (32ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 10:58:32.025 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 690.5708ms
+2026-07-27 10:58:32.043 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:58:32.063 +03:00 [WRN] Beklenen bir hata oluştu. TraceId: 0HNNBK8M6URJJ:00000001
+System.UnauthorizedAccessException: E-posta veya şifre hatalı.
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 38
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+2026-07-27 10:58:32.198 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 401 null application/problem+json 951.3626ms
+2026-07-27 10:59:07.441 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 60
+2026-07-27 10:59:07.451 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:59:07.484 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 10:59:07.516 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 10:59:07.939 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 436.8345ms
+2026-07-27 10:59:07.950 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:59:07.963 +03:00 [WRN] Beklenen bir hata oluştu. TraceId: 0HNNBK8M6URJJ:00000002
+System.UnauthorizedAccessException: E-posta veya şifre hatalı.
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 38
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+2026-07-27 10:59:07.982 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 401 null application/problem+json 540.5631ms
+2026-07-27 10:59:11.685 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 60
+2026-07-27 10:59:11.695 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:59:11.703 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 10:59:11.724 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 10:59:12.037 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 317.4689ms
+2026-07-27 10:59:12.050 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 10:59:12.059 +03:00 [WRN] Beklenen bir hata oluştu. TraceId: 0HNNBK8M6URJJ:00000003
+System.UnauthorizedAccessException: E-posta veya şifre hatalı.
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 38
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+2026-07-27 10:59:12.076 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 401 null application/problem+json 390.7033ms
+2026-07-27 11:05:08.444 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 60
+2026-07-27 11:05:08.455 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 11:05:08.463 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 11:05:08.497 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 11:05:08.957 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 482.2223ms
+2026-07-27 11:05:08.966 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 11:05:08.977 +03:00 [WRN] Beklenen bir hata oluştu. TraceId: 0HNNBK8M6URJK:00000001
+System.UnauthorizedAccessException: E-posta veya şifre hatalı.
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 38
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+2026-07-27 11:05:08.992 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 401 null application/problem+json 547.6157ms
+2026-07-27 11:19:04.914 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 65
+2026-07-27 11:19:04.920 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 11:19:04.926 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 11:19:04.995 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 11:19:05.228 +03:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (DbType = Guid), @p3='?' (DbType = DateTime), @p4='?' (DbType = Guid), @p5='?', @p6='?' (DbType = DateTime), @p7='?', @p8='?' (DbType = Boolean), @p9='?' (DbType = Boolean), @p10='?', @p11='?' (DbType = DateTime), @p12='?' (DbType = Guid), @p13='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "UserSessions" ("Id", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "DeviceName", "ExpiresAt", "IpAddress", "IsDeleted", "IsRevoked", "RefreshToken", "UpdatedAt", "UpdatedBy", "UserId")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13);
+2026-07-27 11:19:05.238 +03:00 [INF] Executing OkObjectResult, writing value of type 'MyBudget.Application.DTOs.Authentication.AuthenticationResult'.
+2026-07-27 11:19:05.245 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 278.7069ms
+2026-07-27 11:19:05.252 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 11:19:05.259 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 200 null application/json; charset=utf-8 345.4679ms
+2026-07-27 11:24:22.355 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Transaction - application/json 192
+2026-07-27 11:24:22.364 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api)'
+2026-07-27 11:24:22.417 +03:00 [INF] Route matched with {action = "Create", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MyBudget.Application.Features.Transactions.Commands.CreateTransaction.CreateTransactionCommand) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:24:22.479 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_CategoryId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_CategoryId
+LIMIT 1
+2026-07-27 11:24:22.502 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."BaseCurrency", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."IsDeleted", u."Language", u."Theme", u."UpdatedAt", u."UpdatedBy", u."UserId"
+FROM "UserSettings" AS u
+WHERE u."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 11:24:22.603 +03:00 [INF] Executed DbCommand (18ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?' (DbType = DateTime), @p5='?' (DbType = Guid), @p6='?' (DbType = Boolean), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?', @p11='?' (DbType = DateTime), @p12='?' (DbType = Guid), @p13='?' (DbType = Guid), @p14='?' (DbType = Decimal), @p15='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Transactions" ("Id", "CategoryId", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "IsDeleted", "Note", "ReceiptImageId", "TransactionDate", "Type", "UpdatedAt", "UpdatedBy", "UserId", "Amount", "Currency")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-27 11:24:22.613 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Guid'.
+2026-07-27 11:24:22.619 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api) in 195.786ms
+2026-07-27 11:24:22.623 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api)'
+2026-07-27 11:24:22.626 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Transaction - 200 null application/json; charset=utf-8 271.0761ms
+2026-07-27 11:28:47.580 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Transaction - null null
+2026-07-27 11:28:47.587 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:28:47.629 +03:00 [INF] Route matched with {action = "GetAll", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.Nullable`1[System.Guid], System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:28:47.704 +03:00 [INF] Executed DbCommand (11ms) [Parameters=[@request_UserId='?' (DbType = Guid), @startDate='?' (DbType = DateTime), @endDate='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", c0."Name" AS "CategoryName", c0."IconCode" AS "CategoryIconCode", c0."ColorHex" AS "CategoryColorHex", t."Amount", t."Currency", t."Type", t."TransactionDate", t."ReceiptImageId", t."Note"
+FROM "Transactions" AS t
+INNER JOIN (
+    SELECT c."Id", c."ColorHex", c."IconCode", c."Name"
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted")
+) AS c0 ON t."CategoryId" = c0."Id"
+WHERE NOT (t."IsDeleted") AND t."UserId" = @request_UserId AND t."TransactionDate" >= @startDate AND t."TransactionDate" <= @endDate
+ORDER BY t."TransactionDate" DESC
+2026-07-27 11:28:47.713 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Transactions.DTOs.TransactionDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 11:28:47.733 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api) in 93.2469ms
+2026-07-27 11:28:47.738 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:28:47.741 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Transaction - 200 null application/json; charset=utf-8 161.2352ms
+2026-07-27 11:30:31.209 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - null null
+2026-07-27 11:30:31.216 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api)'
+2026-07-27 11:30:31.228 +03:00 [INF] Route matched with {action = "GetById", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:30:31.296 +03:00 [INF] Executed DbCommand (30ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", c0."Name" AS "CategoryName", c0."IconCode" AS "CategoryIconCode", c0."ColorHex" AS "CategoryColorHex", t."Amount", t."Currency", t."Type", t."TransactionDate", t."ReceiptImageId", t."Note"
+FROM "Transactions" AS t
+INNER JOIN (
+    SELECT c."Id", c."ColorHex", c."IconCode", c."Name"
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted")
+) AS c0 ON t."CategoryId" = c0."Id"
+WHERE NOT (t."IsDeleted") AND t."Id" = @request_Id AND t."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 11:30:31.302 +03:00 [INF] Executing OkObjectResult, writing value of type 'MyBudget.Application.Features.Transactions.DTOs.TransactionDto'.
+2026-07-27 11:30:31.307 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api) in 72.5286ms
+2026-07-27 11:30:31.312 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api)'
+2026-07-27 11:30:31.316 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - 200 null application/json; charset=utf-8 107.247ms
+2026-07-27 11:36:55.836 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Transaction - application/json 201
+2026-07-27 11:36:55.843 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api)'
+2026-07-27 11:36:55.849 +03:00 [INF] Route matched with {action = "Create", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(MyBudget.Application.Features.Transactions.Commands.CreateTransaction.CreateTransactionCommand) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:36:55.937 +03:00 [INF] Executed DbCommand (17ms) [Parameters=[@request_CategoryId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_CategoryId
+LIMIT 1
+2026-07-27 11:36:55.947 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."BaseCurrency", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."IsDeleted", u."Language", u."Theme", u."UpdatedAt", u."UpdatedBy", u."UserId"
+FROM "UserSettings" AS u
+WHERE u."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 11:36:55.962 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?' (DbType = DateTime), @p3='?' (DbType = Guid), @p4='?' (DbType = DateTime), @p5='?' (DbType = Guid), @p6='?' (DbType = Boolean), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?', @p11='?' (DbType = DateTime), @p12='?' (DbType = Guid), @p13='?' (DbType = Guid), @p14='?' (DbType = Decimal), @p15='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Transactions" ("Id", "CategoryId", "CreatedAt", "CreatedBy", "DeletedAt", "DeletedBy", "IsDeleted", "Note", "ReceiptImageId", "TransactionDate", "Type", "UpdatedAt", "UpdatedBy", "UserId", "Amount", "Currency")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-07-27 11:36:55.970 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Guid'.
+2026-07-27 11:36:55.977 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api) in 90.5585ms
+2026-07-27 11:36:55.981 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.Create (MyBudget.Api)'
+2026-07-27 11:36:55.985 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Transaction - 200 null application/json; charset=utf-8 149.1026ms
+2026-07-27 11:37:22.251 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - null null
+2026-07-27 11:37:22.274 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api)'
+2026-07-27 11:37:22.295 +03:00 [INF] Route matched with {action = "GetById", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetById(System.Guid) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:37:22.318 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", c0."Name" AS "CategoryName", c0."IconCode" AS "CategoryIconCode", c0."ColorHex" AS "CategoryColorHex", t."Amount", t."Currency", t."Type", t."TransactionDate", t."ReceiptImageId", t."Note"
+FROM "Transactions" AS t
+INNER JOIN (
+    SELECT c."Id", c."ColorHex", c."IconCode", c."Name"
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted")
+) AS c0 ON t."CategoryId" = c0."Id"
+WHERE NOT (t."IsDeleted") AND t."Id" = @request_Id AND t."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 11:37:22.325 +03:00 [INF] Executing OkObjectResult, writing value of type 'MyBudget.Application.Features.Transactions.DTOs.TransactionDto'.
+2026-07-27 11:37:22.331 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api) in 19.4513ms
+2026-07-27 11:37:22.338 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.GetById (MyBudget.Api)'
+2026-07-27 11:37:22.342 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - 200 null application/json; charset=utf-8 91.4746ms
+2026-07-27 11:48:46.092 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Transaction - null null
+2026-07-27 11:48:46.099 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:48:46.104 +03:00 [INF] Route matched with {action = "GetAll", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.Nullable`1[System.Guid], System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:48:46.180 +03:00 [INF] Executed DbCommand (17ms) [Parameters=[@request_UserId='?' (DbType = Guid), @startDate='?' (DbType = DateTime), @endDate='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", c0."Name" AS "CategoryName", c0."IconCode" AS "CategoryIconCode", c0."ColorHex" AS "CategoryColorHex", t."Amount", t."Currency", t."Type", t."TransactionDate", t."ReceiptImageId", t."Note"
+FROM "Transactions" AS t
+INNER JOIN (
+    SELECT c."Id", c."ColorHex", c."IconCode", c."Name"
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted")
+) AS c0 ON t."CategoryId" = c0."Id"
+WHERE NOT (t."IsDeleted") AND t."UserId" = @request_UserId AND t."TransactionDate" >= @startDate AND t."TransactionDate" <= @endDate
+ORDER BY t."TransactionDate" DESC
+2026-07-27 11:48:46.188 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Transactions.DTOs.TransactionDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 11:48:46.194 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api) in 55.3938ms
+2026-07-27 11:48:46.198 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:48:46.203 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Transaction - 200 null application/json; charset=utf-8 110.8486ms
+2026-07-27 11:51:00.434 +03:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - application/json 198
+2026-07-27 11:51:00.440 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.Update (MyBudget.Api)'
+2026-07-27 11:51:00.487 +03:00 [INF] Route matched with {action = "Update", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, MyBudget.Application.Features.Transactions.Commands.UpdateTransaction.UpdateTransactionCommand) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:51:00.517 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_Id='?' (DbType = Guid), @request_UserId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", t."CreatedAt", t."CreatedBy", t."DeletedAt", t."DeletedBy", t."IsDeleted", t."Note", t."ReceiptImageId", t."TransactionDate", t."Type", t."UpdatedAt", t."UpdatedBy", t."UserId", t."Amount", t."Currency"
+FROM "Transactions" AS t
+WHERE NOT (t."IsDeleted") AND t."Id" = @request_Id AND t."UserId" = @request_UserId
+LIMIT 1
+2026-07-27 11:51:00.526 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@request_CategoryId='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT c."Id", c."ColorHex", c."CreatedAt", c."CreatedBy", c."DeletedAt", c."DeletedBy", c."DisplayOrder", c."IconCode", c."IsArchived", c."IsDefault", c."IsDeleted", c."Name", c."Type", c."UpdatedAt", c."UpdatedBy", c."UserId"
+FROM "Categories" AS c
+WHERE NOT (c."IsDeleted") AND c."Id" = @request_CategoryId
+LIMIT 1
+2026-07-27 11:51:00.542 +03:00 [INF] Executed DbCommand (9ms) [Parameters=[@p3='?' (DbType = Guid), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Transactions" SET "Note" = @p0, "TransactionDate" = @p1, "Amount" = @p2
+WHERE "Id" = @p3;
+2026-07-27 11:51:00.548 +03:00 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2026-07-27 11:51:00.553 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.Update (MyBudget.Api) in 58.4743ms
+2026-07-27 11:51:00.557 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.Update (MyBudget.Api)'
+2026-07-27 11:51:00.561 +03:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5010/api/Transaction/aedfd124-823e-469c-85bd-b3b9279d5351 - 204 null null 126.8059ms
+2026-07-27 11:51:30.134 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/api/Transaction - null null
+2026-07-27 11:51:30.141 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:51:30.148 +03:00 [INF] Route matched with {action = "GetAll", controller = "Transaction"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll(System.Nullable`1[System.DateTime], System.Nullable`1[System.DateTime], System.Nullable`1[System.Guid], System.Nullable`1[MyBudget.Domain.Enums.TransactionType]) on controller MyBudget.Api.Controllers.TransactionController (MyBudget.Api).
+2026-07-27 11:51:30.201 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@request_UserId='?' (DbType = Guid), @startDate='?' (DbType = DateTime), @endDate='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT t."Id", t."CategoryId", c0."Name" AS "CategoryName", c0."IconCode" AS "CategoryIconCode", c0."ColorHex" AS "CategoryColorHex", t."Amount", t."Currency", t."Type", t."TransactionDate", t."ReceiptImageId", t."Note"
+FROM "Transactions" AS t
+INNER JOIN (
+    SELECT c."Id", c."ColorHex", c."IconCode", c."Name"
+    FROM "Categories" AS c
+    WHERE NOT (c."IsDeleted")
+) AS c0 ON t."CategoryId" = c0."Id"
+WHERE NOT (t."IsDeleted") AND t."UserId" = @request_UserId AND t."TransactionDate" >= @startDate AND t."TransactionDate" <= @endDate
+ORDER BY t."TransactionDate" DESC
+2026-07-27 11:51:30.208 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[MyBudget.Application.Features.Transactions.DTOs.TransactionDto, MyBudget.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-07-27 11:51:30.215 +03:00 [INF] Executed action MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api) in 25.4208ms
+2026-07-27 11:51:30.219 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.TransactionController.GetAll (MyBudget.Api)'
+2026-07-27 11:51:30.224 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/api/Transaction - 200 null application/json; charset=utf-8 89.1666ms
+2026-07-27 14:34:43.421 +03:00 [INF] User profile is available. Using 'C:\Users\Zzz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-27 14:34:43.871 +03:00 [INF] Now listening on: http://localhost:5010
+2026-07-27 14:34:43.888 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-27 14:34:43.893 +03:00 [INF] Hosting environment: Development
+2026-07-27 14:34:43.898 +03:00 [INF] Content root path: C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api
+2026-07-27 14:35:12.077 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger - null null
+2026-07-27 14:35:12.219 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger - 301 0 null 144.9013ms
+2026-07-27 14:35:12.240 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+2026-07-27 14:35:12.431 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 200 null text/html;charset=utf-8 191.5077ms
+2026-07-27 14:35:12.465 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - null null
+2026-07-27 14:35:12.474 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.css - null null
+2026-07-27 14:35:12.479 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+2026-07-27 14:35:12.479 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.js - null null
+2026-07-27 14:35:12.479 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-27 14:35:12.503 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.css - 200 152 text/css 28.717ms
+2026-07-27 14:35:12.551 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 200 77731 text/javascript 71.378ms
+2026-07-27 14:35:12.514 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.js - 200 null application/javascript;charset=utf-8 35.5326ms
+2026-07-27 14:35:12.503 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - 200 26499 text/css 37.6167ms
+2026-07-27 14:35:12.551 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 200 421507 text/javascript 71.8416ms
+2026-07-27 14:35:13.539 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-07-27 14:35:13.935 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 395.3268ms
+2026-07-27 14:49:32.714 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 65
+2026-07-27 14:49:32.733 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-07-27 14:49:32.839 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:49:32.915 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 14:49:32.964 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-27 14:49:35.781 +03:00 [WRN] Entity 'Category' has a global query filter defined and is the required end of a relationship with the entity 'ScheduledTransaction'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-27 14:49:37.933 +03:00 [ERR] Failed executing DbCommand (198ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."ProfileImageId", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 14:49:38.001 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyBudget.Infrastructure.Persistence.Context.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:49:38.052 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 5109.8548ms
+2026-07-27 14:49:38.068 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:49:38.086 +03:00 [ERR] Beklenmeyen bir sistem hatası oluştu. TraceId: 0HNNBQCFC1V8F:00000001
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 35
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:49:38.257 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 500 null application/problem+json 5543.073ms
+2026-07-27 14:51:19.562 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 65
+2026-07-27 14:51:19.577 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:51:19.588 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 14:51:19.808 +03:00 [ERR] Failed executing DbCommand (12ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."ProfileImageId", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 14:51:19.825 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyBudget.Infrastructure.Persistence.Context.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:51:19.848 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 244.8432ms
+2026-07-27 14:51:19.858 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:51:19.870 +03:00 [ERR] Beklenmeyen bir sistem hatası oluştu. TraceId: 0HNNBQCFC1V8F:00000002
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 35
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:51:19.904 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 500 null application/problem+json 342.2814ms
+2026-07-27 14:52:44.227 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 65
+2026-07-27 14:52:44.240 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:52:44.249 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 14:52:44.322 +03:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."ProfileImageId", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 14:52:44.346 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyBudget.Infrastructure.Persistence.Context.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:52:44.380 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 118.5342ms
+2026-07-27 14:52:44.395 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 14:52:44.410 +03:00 [ERR] Beklenmeyen bir sistem hatası oluştu. TraceId: 0HNNBQCFC1V8F:00000003
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 35
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 14:52:44.446 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 500 null application/problem+json 219.6919ms
+2026-07-27 15:36:50.551 +03:00 [INF] User profile is available. Using 'C:\Users\Zzz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-27 15:36:50.744 +03:00 [INF] Now listening on: http://localhost:5010
+2026-07-27 15:36:50.751 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-27 15:36:50.754 +03:00 [INF] Hosting environment: Development
+2026-07-27 15:36:50.758 +03:00 [INF] Content root path: C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api
+2026-07-27 15:38:05.661 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.html - null null
+2026-07-27 15:38:06.029 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.html - 304 null null 372.6705ms
+2026-07-27 15:38:06.066 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - null null
+2026-07-27 15:38:06.066 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.css - null null
+2026-07-27 15:38:06.068 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - null null
+2026-07-27 15:38:06.068 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/index.js - null null
+2026-07-27 15:38:06.068 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-27 15:38:06.111 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.css - 304 null null 44.7432ms
+2026-07-27 15:38:06.111 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui.css - 304 null null 45.5909ms
+2026-07-27 15:38:06.127 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-bundle.js - 304 null null 59.1046ms
+2026-07-27 15:38:06.135 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/index.js - 304 null null 66.8562ms
+2026-07-27 15:38:06.176 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/swagger-ui-standalone-preset.js - 304 null null 107.9303ms
+2026-07-27 15:38:07.246 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - null null
+2026-07-27 15:38:07.738 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5010/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 492.7497ms
+2026-07-27 15:40:05.111 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 61
+2026-07-27 15:40:05.164 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-07-27 15:40:05.280 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 15:40:05.368 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 15:40:05.432 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-27 15:40:07.928 +03:00 [WRN] Entity 'Category' has a global query filter defined and is the required end of a relationship with the entity 'ScheduledTransaction'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-27 15:40:10.586 +03:00 [ERR] Failed executing DbCommand (213ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."ProfileImageId", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 15:40:10.686 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyBudget.Infrastructure.Persistence.Context.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 15:40:10.800 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 5357.7825ms
+2026-07-27 15:40:10.950 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 15:40:10.975 +03:00 [ERR] Beklenmeyen bir sistem hatası oluştu. TraceId: 0HNNBRFJVLNPB:00000001
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 35
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 15:40:11.156 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 500 null application/problem+json 6044.8348ms
+2026-07-27 15:43:18.379 +03:00 [INF] Application is shutting down...
+2026-07-27 15:47:01.504 +03:00 [INF] User profile is available. Using 'C:\Users\Zzz\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-27 15:47:01.702 +03:00 [INF] Now listening on: http://localhost:5010
+2026-07-27 15:47:01.716 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-27 15:47:01.721 +03:00 [INF] Hosting environment: Development
+2026-07-27 15:47:01.728 +03:00 [INF] Content root path: C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api
+2026-07-27 15:47:08.079 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5010/api/Auth/login - application/json 61
+2026-07-27 15:47:08.316 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-07-27 15:47:08.420 +03:00 [INF] Executing endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 15:47:08.501 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MyBudget.Application.Features.Authentication.Commands.Login.LoginCommand) on controller MyBudget.Api.Controllers.AuthController (MyBudget.Api).
+2026-07-27 15:47:08.603 +03:00 [WRN] You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+2026-07-27 15:47:10.741 +03:00 [WRN] Entity 'Category' has a global query filter defined and is the required end of a relationship with the entity 'ScheduledTransaction'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+2026-07-27 15:47:12.776 +03:00 [ERR] Failed executing DbCommand (170ms) [Parameters=[@email='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT u."Id", u."CreatedAt", u."CreatedBy", u."DeletedAt", u."DeletedBy", u."Email", u."FirstName", u."IsActive", u."IsDeleted", u."LastLoginAt", u."LastName", u."PasswordHash", u."ProfileImageId", u."SecurityStamp", u."UpdatedAt", u."UpdatedBy"
+FROM "Users" AS u
+WHERE u."Email" = @email AND NOT (u."IsDeleted")
+LIMIT 2
+2026-07-27 15:47:12.877 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'MyBudget.Infrastructure.Persistence.Context.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 15:47:12.943 +03:00 [INF] Executed action MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api) in 4402.6983ms
+2026-07-27 15:47:12.965 +03:00 [INF] Executed endpoint 'MyBudget.Api.Controllers.AuthController.Login (MyBudget.Api)'
+2026-07-27 15:47:12.985 +03:00 [ERR] Beklenmeyen bir sistem hatası oluştu. TraceId: 0HNNBRKLKSGOR:00000001
+Npgsql.PostgresException (0x80004005): 42703: column u.ProfileImageId does not exist
+
+POSITION: 180
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at MyBudget.Application.Features.Authentication.Commands.Login.LoginCommandHandler.Handle(LoginCommand request, CancellationToken cancellationToken) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Application\Features\Authentication\Commands\Login\LoginCommandHandler.cs:line 35
+   at MyBudget.Api.Controllers.AuthController.Login(LoginCommand command) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Controllers\AuthController.cs:line 31
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at MyBudget.Api.Middlewares.ExceptionMiddleware.InvokeAsync(HttpContext httpContext) in C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Api\Middlewares\ExceptionMiddleware.cs:line 39
+  Exception data:
+    Severity: ERROR
+    SqlState: 42703
+    MessageText: column u.ProfileImageId does not exist
+    Position: 180
+    File: parse_relation.c
+    Line: 3722
+    Routine: errorMissingColumn
+2026-07-27 15:47:13.193 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5010/api/Auth/login - 500 null application/problem+json 5118.9179ms

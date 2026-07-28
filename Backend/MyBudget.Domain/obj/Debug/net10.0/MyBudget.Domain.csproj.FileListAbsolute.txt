@@ -1,0 +1,11 @@
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\bin\Debug\net10.0\MyBudget.Domain.deps.json
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\bin\Debug\net10.0\MyBudget.Domain.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\bin\Debug\net10.0\MyBudget.Domain.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.AssemblyInfoInputs.cache
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.AssemblyInfo.cs
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\refint\MyBudget.Domain.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\MyBudget.Domain.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Domain\obj\Debug\net10.0\ref\MyBudget.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Infrastructure.deps.json
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Infrastructure.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Infrastructure.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Application.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Domain.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Application.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\bin\Debug\net10.0\MyBudget.Domain.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.AssemblyInfo.cs
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.4D388BEA.Up2Date
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\refint\MyBudget.Infrastructure.dll
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\MyBudget.Infrastructure.pdb
+C:\Users\Zzz\Desktop\mobilProjelerim\MyBudget\Backend\MyBudget.Infrastructure\obj\Debug\net10.0\ref\MyBudget.Infrastructure.dll
