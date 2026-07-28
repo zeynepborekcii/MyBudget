@@ -3,16 +3,19 @@ using Microsoft.EntityFrameworkCore;
 using MyBudget.Application.Exceptions;
 using MyBudget.Application.Interfaces.Context;
 using MyBudget.Domain.ValueObjects;
+using MyBudget.Application.Interfaces.Services;
 
 namespace MyBudget.Application.Features.Transactions.Commands.UpdateTransaction;
 
 public class UpdateTransactionCommandHandler : IRequestHandler<UpdateTransactionCommand, Unit>
 {
     private readonly IApplicationDbContext _context;
+    private readonly IFileStorageService _fileStorageService;
 
-    public UpdateTransactionCommandHandler(IApplicationDbContext context)
+    public UpdateTransactionCommandHandler(IApplicationDbContext context, IFileStorageService fileStorageService)
     {
         _context = context;
+        _fileStorageService = fileStorageService;
     }
 
     public async Task<Unit> Handle(UpdateTransactionCommand request, CancellationToken cancellationToken)
@@ -52,6 +55,21 @@ public class UpdateTransactionCommandHandler : IRequestHandler<UpdateTransaction
         // Usually, editing amount doesn't change currency unless specified. Since DTO has no currency, 
         // we keep the existing currency.
         var currentCurrency = transaction.Amount.Currency;
+
+        if (transaction.ReceiptImageId != request.ReceiptImageId)
+        {
+            if (!string.IsNullOrEmpty(transaction.ReceiptImageId))
+            {
+                try
+                {
+                    await _fileStorageService.DeleteFileAsync(transaction.ReceiptImageId, cancellationToken);
+                }
+                catch
+                {
+                    // Receipt deletion must never prevent transaction update/deletion if the file is already missing or locked.
+                }
+            }
+        }
 
         transaction.CategoryId = request.CategoryId;
         transaction.Amount = new Money(request.Amount, currentCurrency);

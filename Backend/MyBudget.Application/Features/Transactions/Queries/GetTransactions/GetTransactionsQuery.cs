@@ -1,11 +1,12 @@
 using MediatR;
+using MyBudget.Application.Common.Pagination;
 using MyBudget.Application.Features.Transactions.DTOs;
 using MyBudget.Domain.Enums;
 using System.Text.Json.Serialization;
 
 namespace MyBudget.Application.Features.Transactions.Queries.GetTransactions;
 
-public class GetTransactionsQuery : IRequest<List<TransactionDto>>
+public class GetTransactionsQuery : PaginationParameters, IRequest<PagedResult<TransactionDto>>
 {
     [JsonIgnore]
     public Guid UserId { get; set; }

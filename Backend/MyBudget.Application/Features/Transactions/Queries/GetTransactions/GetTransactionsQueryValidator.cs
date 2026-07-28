@@ -45,5 +45,15 @@ public class GetTransactionsQueryValidator : AbstractValidator<GetTransactionsQu
         RuleFor(v => v.SortDirection)
             .IsInEnum()
             .When(v => v.SortDirection.HasValue);
+
+        RuleFor(v => v.PageNumber)
+            .GreaterThanOrEqualTo(1)
+            .WithMessage("Sayfa numarası 1 veya daha büyük olmalıdır.");
+
+        RuleFor(v => v.PageSize)
+            .GreaterThanOrEqualTo(1)
+            .WithMessage("Sayfa boyutu 1 veya daha büyük olmalıdır.")
+            .LessThanOrEqualTo(100)
+            .WithMessage("Sayfa boyutu 100'den büyük olamaz.");
     }
 }

@@ -4,6 +4,7 @@ using MyBudget.Application.Features.Authentication.Commands.Login;
 using MyBudget.Application.Features.Authentication.Commands.Logout;
 using MyBudget.Application.Features.Authentication.Commands.RefreshToken;
 using MyBudget.Application.Features.Authentication.Commands.Register;
+using System.Security.Claims;
 
 namespace MyBudget.Api.Controllers;
 
@@ -71,17 +72,24 @@ public class AuthController : ControllerBase
     }
 
     /// <summary>
-    /// Logs out a user and invalidates their refresh token.
+    /// Logs out a user and invalidates all their refresh tokens.
     /// </summary>
-    /// <param name="command">The logout command.</param>
     /// <returns>No content on success.</returns>
     /// <response code="204">Logged out successfully.</response>
-    /// <response code="400">If the token is invalid.</response>
+    /// <response code="401">If the user is not authenticated.</response>
     [HttpPost("logout")]
+    [Microsoft.AspNetCore.Authorization.Authorize]
     [ProducesResponseType(StatusCodes.Status204NoContent)]
-    [ProducesResponseType(StatusCodes.Status400BadRequest)]
-    public async Task<IActionResult> Logout([FromBody] LogoutCommand command)
+    [ProducesResponseType(StatusCodes.Status401Unauthorized)]
+    public async Task<IActionResult> Logout()
     {
+        var userIdString = User.FindFirstValue(System.Security.Claims.ClaimTypes.NameIdentifier);
+        if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
+        {
+            return Unauthorized();
+        }
+
+        var command = new LogoutCommand(userId);
         await _mediator.Send(command);
         return NoContent();
     }

@@ -26,32 +26,46 @@ public class RefreshTokenCommandHandler : IRequestHandler<RefreshTokenCommand, A
 
     public async Task<AuthenticationResult> Handle(RefreshTokenCommand request, CancellationToken cancellationToken)
     {
-        var session = await _dbContext.UserSessions
-            .Include(s => s.User)
-            .SingleOrDefaultAsync(s => s.RefreshToken == request.RefreshToken && !s.IsRevoked && !s.IsDeleted, cancellationToken);
+        var existingToken = await _dbContext.RefreshTokens
+            .Include(t => t.User)
+            .SingleOrDefaultAsync(t => t.Token == request.RefreshToken, cancellationToken);
 
-        if (session == null || session.User == null || session.User.IsDeleted)
+        if (existingToken == null || existingToken.User == null || existingToken.User.IsDeleted)
         {
             throw new UnauthorizedAccessException("Geçersiz Refresh Token.");
         }
 
-        if (session.ExpiresAt <= _dateTimeProvider.UtcNow)
+        if (existingToken.IsRevoked)
         {
-            session.IsRevoked = true;
-            session.UpdatedAt = _dateTimeProvider.UtcNow;
-            await _dbContext.SaveChangesAsync(cancellationToken);
+            // Security measure: if a revoked token is used, it might be compromised. We could revoke all tokens for this user.
+            throw new UnauthorizedAccessException("Refresh Token iptal edilmiş.");
+        }
+
+        if (existingToken.IsExpired)
+        {
             throw new UnauthorizedAccessException("Refresh Token süresi dolmuş.");
         }
 
-        var accessToken = _jwtProvider.GenerateAccessToken(session.User);
-        var newRefreshToken = _jwtProvider.GenerateRefreshToken();
+        var accessToken = _jwtProvider.GenerateAccessToken(existingToken.User);
+        var newRefreshTokenString = _jwtProvider.GenerateRefreshToken();
 
-        session.RefreshToken = newRefreshToken;
-        session.ExpiresAt = _dateTimeProvider.UtcNow.AddDays(7);
-        session.UpdatedAt = _dateTimeProvider.UtcNow;
+        // Revoke the old token
+        existingToken.RevokedAt = _dateTimeProvider.UtcNow;
+        existingToken.ReplacedByToken = newRefreshTokenString;
 
+        // Create the new token
+        var newRefreshToken = new MyBudget.Domain.Entities.RefreshToken
+        {
+            Id = Guid.NewGuid(),
+            UserId = existingToken.UserId,
+            Token = newRefreshTokenString,
+            ExpiresAt = _dateTimeProvider.UtcNow.AddDays(180),
+            CreatedAt = _dateTimeProvider.UtcNow
+        };
+
+        await _dbContext.RefreshTokens.AddAsync(newRefreshToken, cancellationToken);
         await _dbContext.SaveChangesAsync(cancellationToken);
 
-        return new AuthenticationResult(accessToken, newRefreshToken, 60);
+        return new AuthenticationResult(accessToken, newRefreshTokenString, 60);
     }
 }

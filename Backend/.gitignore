@@ -1,0 +1,23 @@
+# Build
+bin/
+obj/
+
+# Logs
+MyBudget.Api/Logs/
+**/Logs/
+*.log
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,12 +1,13 @@
 using MediatR;
 using Microsoft.EntityFrameworkCore;
+using MyBudget.Application.Common.Pagination;
 using MyBudget.Application.Features.Transactions.DTOs;
 using MyBudget.Application.Interfaces.Context;
 using MyBudget.Domain.Enums;
 
 namespace MyBudget.Application.Features.Transactions.Queries.GetTransactions;
 
-public class GetTransactionsQueryHandler : IRequestHandler<GetTransactionsQuery, List<TransactionDto>>
+public class GetTransactionsQueryHandler : IRequestHandler<GetTransactionsQuery, PagedResult<TransactionDto>>
 {
     private readonly IApplicationDbContext _context;
 
@@ -15,9 +16,10 @@ public class GetTransactionsQueryHandler : IRequestHandler<GetTransactionsQuery,
         _context = context;
     }
 
-    public async Task<List<TransactionDto>> Handle(GetTransactionsQuery request, CancellationToken cancellationToken)
+    public async Task<PagedResult<TransactionDto>> Handle(GetTransactionsQuery request, CancellationToken cancellationToken)
     {
         var query = _context.Transactions
+            .AsNoTracking()
             .Include(t => t.Category)
             .Where(t => t.UserId == request.UserId);
 
@@ -131,7 +133,11 @@ public class GetTransactionsQueryHandler : IRequestHandler<GetTransactionsQuery,
             };
         }
 
+        var totalCount = await query.CountAsync(cancellationToken);
+
         var transactions = await query
+            .Skip((request.PageNumber - 1) * request.PageSize)
+            .Take(request.PageSize)
             .Select(t => new TransactionDto
             {
                 Id = t.Id,
@@ -148,6 +154,6 @@ public class GetTransactionsQueryHandler : IRequestHandler<GetTransactionsQuery,
             })
             .ToListAsync(cancellationToken);
 
-        return transactions;
+        return new PagedResult<TransactionDto>(transactions, totalCount, request.PageNumber, request.PageSize);
     }
 }

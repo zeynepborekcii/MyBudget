@@ -39,24 +39,20 @@ public class LoginCommandHandler : IRequestHandler<LoginCommand, AuthenticationR
         }
 
         var accessToken = _jwtProvider.GenerateAccessToken(user);
-        var refreshToken = _jwtProvider.GenerateRefreshToken();
+        var refreshTokenString = _jwtProvider.GenerateRefreshToken();
 
-        var userSession = new UserSession
+        var refreshTokenEntity = new MyBudget.Domain.Entities.RefreshToken
         {
             Id = Guid.NewGuid(),
             UserId = user.Id,
-            RefreshToken = refreshToken,
-            ExpiresAt = _dateTimeProvider.UtcNow.AddDays(7),
-            IpAddress = "Unknown",
-            DeviceName = "Unknown",
-            IsRevoked = false,
-            CreatedAt = _dateTimeProvider.UtcNow,
-            IsDeleted = false
+            Token = refreshTokenString,
+            ExpiresAt = _dateTimeProvider.UtcNow.AddDays(180),
+            CreatedAt = _dateTimeProvider.UtcNow
         };
 
-        await _dbContext.UserSessions.AddAsync(userSession, cancellationToken);
+        await _dbContext.RefreshTokens.AddAsync(refreshTokenEntity, cancellationToken);
         await _dbContext.SaveChangesAsync(cancellationToken);
 
-        return new AuthenticationResult(accessToken, refreshToken, 60);
+        return new AuthenticationResult(accessToken, refreshTokenString, 60);
     }
 }

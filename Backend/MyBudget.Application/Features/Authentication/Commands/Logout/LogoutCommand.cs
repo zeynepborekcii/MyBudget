@@ -3,5 +3,5 @@ using MediatR;
 namespace MyBudget.Application.Features.Authentication.Commands.Logout;
 
 public record LogoutCommand(
-    string RefreshToken
+    Guid UserId
 ) : IRequest;

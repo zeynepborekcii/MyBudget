@@ -18,13 +18,17 @@ public class LogoutCommandHandler : IRequestHandler<LogoutCommand>
 
     public async Task Handle(LogoutCommand request, CancellationToken cancellationToken)
     {
-        var session = await _dbContext.UserSessions
-            .SingleOrDefaultAsync(s => s.RefreshToken == request.RefreshToken && !s.IsRevoked && !s.IsDeleted, cancellationToken);
+        var activeTokens = await _dbContext.RefreshTokens
+            .Where(t => t.UserId == request.UserId && t.RevokedAt == null && t.ExpiresAt > _dateTimeProvider.UtcNow)
+            .ToListAsync(cancellationToken);
 
-        if (session != null)
+        if (activeTokens.Any())
         {
-            session.IsRevoked = true;
-            session.UpdatedAt = _dateTimeProvider.UtcNow;
+            foreach (var token in activeTokens)
+            {
+                token.RevokedAt = _dateTimeProvider.UtcNow;
+            }
+            
             await _dbContext.SaveChangesAsync(cancellationToken);
         }
     }

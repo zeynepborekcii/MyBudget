@@ -12,6 +12,7 @@ public interface IApplicationDbContext
     DbSet<Transaction> Transactions { get; }
     DbSet<ScheduledTransaction> ScheduledTransactions { get; }
     DbSet<Notification> Notifications { get; }
+    DbSet<RefreshToken> RefreshTokens { get; }
 
     Task<int> SaveChangesAsync(CancellationToken cancellationToken);
 }

@@ -40,11 +40,13 @@ public class TransactionController : ControllerBase
     /// <param name="maxAmount">Optional maximum amount filter.</param>
     /// <param name="sortBy">Optional field to sort by.</param>
     /// <param name="sortDirection">Optional sort direction (Ascending/Descending).</param>
-    /// <returns>A list of transactions.</returns>
-    /// <response code="200">Returns the filtered transactions.</response>
+    /// <param name="pageNumber">Optional page number (default 1).</param>
+    /// <param name="pageSize">Optional page size (default 20, max 100).</param>
+    /// <returns>A paged list of transactions.</returns>
+    /// <response code="200">Returns the filtered and paged transactions.</response>
     /// <response code="401">If the user is not authenticated.</response>
     [HttpGet]
-    [ProducesResponseType(typeof(IEnumerable<MyBudget.Application.Features.Transactions.DTOs.TransactionDto>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(MyBudget.Application.Common.Pagination.PagedResult<MyBudget.Application.Features.Transactions.DTOs.TransactionDto>), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status401Unauthorized)]
     public async Task<IActionResult> GetAll(
         [FromQuery] string? search,
@@ -56,7 +58,9 @@ public class TransactionController : ControllerBase
         [FromQuery] decimal? minAmount,
         [FromQuery] decimal? maxAmount,
         [FromQuery] TransactionSortBy? sortBy,
-        [FromQuery] SortDirection? sortDirection)
+        [FromQuery] SortDirection? sortDirection,
+        [FromQuery] int pageNumber = 1,
+        [FromQuery] int pageSize = 20)
     {
         var userIdString = User.FindFirstValue(ClaimTypes.NameIdentifier);
         if (string.IsNullOrEmpty(userIdString) || !Guid.TryParse(userIdString, out var userId))
@@ -76,7 +80,9 @@ public class TransactionController : ControllerBase
             MinAmount = minAmount,
             MaxAmount = maxAmount,
             SortBy = sortBy,
-            SortDirection = sortDirection
+            SortDirection = sortDirection,
+            PageNumber = pageNumber,
+            PageSize = pageSize
         };
 
         var result = await _mediator.Send(query);
